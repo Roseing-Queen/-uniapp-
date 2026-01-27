@@ -59,3 +59,8 @@ uniapp转微信小程序报错如下(The error when converting uniapp to WeChat 
 解决方案：检查路径引入（大部分是路径引入出现问题）
 Solution: Check the path import (most of the time the issue is with the path import)
 
+微信小程序子组件调用父组件方法并传参（使用v:绑定方式）时会出现部分异常情况
+Calling Parent Methods: When a child component in WeChat Mini Programs calls a parent component's method and passes parameters (using v: binding), some abnormal situations may occur.
+
+微信小程序的iframe中不支持sessionStorage，需改用状态管理方案
+sessionStorage in iframe: sessionStorage is not supported in iframes of WeChat Mini Programs; use state management solutions instead.
